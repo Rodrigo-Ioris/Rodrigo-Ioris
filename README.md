@@ -96,8 +96,10 @@ I am continuously developing my technical and analytical skills through academic
 
 ## 🤝 Connect with Me
 
-- [LinkedIn](https://www.linkedin.com/in/rodrigoioris/)
-- [GitHub](https://github.com/Rodrigo-Ioris)
+I am always interested in connecting with professionals, recruiters and organisations working in Data Analytics, Business Analysis and Business Intelligence.
+
+- **LinkedIn:** [linkedin.com/in/rodrigoioris](https://www.linkedin.com/in/rodrigoioris/)
+- **GitHub:** [github.com/Rodrigo-Ioris](https://github.com/Rodrigo-Ioris)
 
 ---
 *Open to opportunities and projects in Business and Data Analysis in the UK.*
