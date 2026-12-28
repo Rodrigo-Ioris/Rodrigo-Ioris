@@ -69,9 +69,18 @@ Pontifical Catholic University of Rio Grande do Sul (PUCRS), Brazil | 2007
 
 ## 💼 Professional Background
 
-10+ years of experience across sales, customer relationship management and commercial operations, including experience in the pharmaceutical industry.
+Over 10 years of professional experience in sales, account management, customer relationship management and commercial operations.
 
-Interested in applying analytical thinking, business knowledge and technology to solve practical business problems.
+Throughout my career, I have developed experience in:
+
+- Commercial performance monitoring and KPI reporting.
+- Customer relationship management and account development.
+- Sales operations and business process support.
+- Data-driven decision-making and performance analysis.
+- Cross-functional collaboration and stakeholder communication.
+- Pharmaceutical and healthcare industry environments.
+
+I am now combining this business experience with technical skills in data analysis, SQL, Python and Power BI to support business intelligence and informed decision-making.
 
 ## 🌱 Currently Learning
 
