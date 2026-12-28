@@ -58,7 +58,14 @@ Programming project demonstrating problem-solving and software development funda
 ## 🎓 Education
 
 **BSc (Hons) Computer Science**  
-Bath Spa University | Expected 2028
+Bath Spa University, United Kingdom  
+Expected Graduation: 2028
+
+**MBA in Compliance**  
+Pontifical Catholic University of Rio Grande do Sul (PUCRS), Brazil | 2020
+
+**Bachelor's Degree in Business Administration**  
+Pontifical Catholic University of Rio Grande do Sul (PUCRS), Brazil | 2007
 
 ## 💼 Professional Background
 
