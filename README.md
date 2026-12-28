@@ -21,12 +21,39 @@ My background has given me a practical understanding of business performance, KP
 
 ## 📌 Featured Projects
 
-- **Data-Driven-App** – Data-focused application project.
-- **IT-Support-Desk** – IT support desk application.
-- **CodeLab-II** – Programming coursework and practical exercises.
-- **Web-Dev-II-GitHub** – Web development coursework.
-- **Assessment-1** – University assessment project.
-- **Vending-Machine** – Programming project.
+### 🔹 Data-Driven-App – Vulnerability Scanner
+A C++ desktop application developed with openFrameworks to retrieve IP address information, identify open ports and display available vulnerability data using external APIs.
+
+**Technologies:** C++, openFrameworks, Shodan API, IPWho.is API.
+
+[View Project](https://github.com/Rodrigo-Ioris/Data-Driven-App)
+
+### 🔹 IT-Support-Desk – Support Ticket Management System
+A web application developed to create, manage, search and track IT support tickets, featuring a dashboard with ticket statistics and a responsive interface.
+
+**Technologies:** React, JavaScript, Node.js, Express.js, HTML, CSS.
+
+[View Project](https://github.com/Rodrigo-Ioris/IT-Support-Desk)
+
+### 🔹 CodeLab-II – Programming Practice
+University programming exercises and practical work demonstrating software development fundamentals.
+
+[View Project](https://github.com/Rodrigo-Ioris/CodeLab-II)
+
+### 🔹 Web-Dev-II-GitHub – Web Development
+University coursework repository containing practical web development and assessment activities.
+
+[View Project](https://github.com/Rodrigo-Ioris/Web-Dev-II-GitHub)
+
+### 🔹 Assessment-1 – University Project
+Academic project demonstrating the application of programming and technical skills.
+
+[View Project](https://github.com/Rodrigo-Ioris/Assessment-1)
+
+### 🔹 Vending-Machine – Programming Project
+Programming project demonstrating problem-solving and software development fundamentals.
+
+[View Project](https://github.com/Rodrigo-Ioris/Vending-Machine)
 
 ## 🎓 Education
 
