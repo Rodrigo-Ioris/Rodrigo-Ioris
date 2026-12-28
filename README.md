@@ -10,7 +10,7 @@ My background has given me a practical understanding of business performance, KP
 - **Business Analyst** – Business performance, process improvement and requirements analysis.
 - **BI Analyst** – Power BI dashboards, KPI monitoring and data visualisation.
 
-**Career Goal:** Entry-level opportunities in Business Analysis, Data and Business Intelligence in the UK.
+**Career Goal:** Open to opportunities in Business Analysis, Data and Business Intelligence in the UK.
 
 ## 🛠️ Technical Skills
 
