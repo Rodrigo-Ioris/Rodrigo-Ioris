@@ -84,7 +84,15 @@ I am now combining this business experience with technical skills in data analys
 
 ## 🌱 Currently Learning
 
-Power BI · SQL · Python · Data Analysis · Business Intelligence
+I am continuously developing my technical and analytical skills through academic studies and practical projects.
+
+- **Power BI:** Data visualisation, dashboards and business reporting.
+- **SQL:** Database querying, data extraction and manipulation.
+- **Python:** Programming fundamentals and data analysis.
+- **Data Analytics:** Data cleaning, exploration and interpretation.
+- **Business Intelligence:** KPI monitoring and business performance analysis.
+
+**Current Goal:** Build practical projects that combine business knowledge, data analysis and technology to solve real-world business problems.
 
 ## 🤝 Connect with Me
 
