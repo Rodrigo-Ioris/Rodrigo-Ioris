@@ -6,11 +6,9 @@ My background has given me a practical understanding of business performance, KP
 
 ## 🎯 Career Focus
 
-- **Data Analyst** – Data analysis, reporting and business insights.
 - **Business Analyst** – Business performance, process improvement and requirements analysis.
+- **Data Analyst** – Data analysis, reporting and business insights.
 - **BI Analyst** – Power BI dashboards, KPI monitoring and data visualisation.
-
-**Career Goal:** Open to opportunities in Business Analysis, Data and Business Intelligence in the UK.
 
 ## 🛠️ Technical Skills
 
