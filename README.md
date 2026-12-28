@@ -46,4 +46,4 @@ Power BI · SQL · Python · Data Analysis · Business Intelligence
 - [GitHub](https://github.com/Rodrigo-Ioris)
 
 ---
-*Open to entry-level opportunities, internships and projects in Business and Data Analysis in the UK.*
+*Open to opportunities and projects in Business and Data Analysis in the UK.*
