@@ -5,9 +5,12 @@ I am transitioning into data and business analysis, combining more than 10 years
 My background has given me a practical understanding of business performance, KPIs, reporting and customer needs. I am now developing my technical skills to turn data into clear insights that support better business decisions.
 
 ## 🎯 Career Focus
-- Business Analyst
-- Data Analyst 
-- Business Intelligence / Reporting Analyst
+
+- **Data Analyst** – Data analysis, reporting and business insights.
+- **Business Analyst** – Business performance, process improvement and requirements analysis.
+- **BI Analyst** – Power BI dashboards, KPI monitoring and data visualisation.
+
+**Career Goal:** Entry-level opportunities in Business Analysis, Data and Business Intelligence in the UK.
 
 ## 🛠️ Technical Skills
 
